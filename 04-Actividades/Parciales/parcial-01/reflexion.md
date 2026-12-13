@@ -1,6 +1,8 @@
-# Reflexión Parcial 01 (Oral)
+# Parcial #1 (Oral) - Reflexión
 
-- **Nota aproximada obtenida:**
-- **Temas que dominé:**
-- **Temas que no dominé:**
-- **¿Qué podría haber hecho diferente para mejorar esta nota?**
+- **Temas evaluados:** HTML5, CSS3, maquetación y arquitectura web.
+
+### Reflexión:
+- **Qué dominé:** Explicación fluida del DOM, semántica y propiedades de diseño responsive.
+- **Qué no dominé del todo:** Detalles específicos de especificidad en CSS.
+- **Qué habría hecho diferente:** Preparar ejemplos visuales rápidos antes de la sustentación oral para mayor claridad.

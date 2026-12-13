@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Metadato de Autor -->
+    <meta name="author" content="OMAR MOJICA - 8-1051-242">
+    
+    <title>Laboratorio 1 - Estructura Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Fondo azul claro por terminar en dígito par (2) */
+            background-color: #e8f4f8; 
+        }
+        header {
+            background-color: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        nav {
+            background-color: #374151;
+            padding: 0.5rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #1f2937;
+            color: white;
+            margin-top: 20px;
+        }
+        .highlight {
+            background-color: #eef2ff;
+            padding: 10px;
+            border-left: 4px solid #4f46e5;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <h1>Portal Web de: Omar Mojica</h1>
+        <p>Universidad Tecnológica de Panamá | Licenciatura en Ciberseguridad</p>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- SECCIÓN 1: SOBRE MÍ -->
+        <section id="sobre-mi">
+            <h2>Perfil del Estudiante</h2>
+            <div class="highlight">
+                <p><strong>Cédula:</strong> 8-1051-242</p>
+                <p><strong>Correo:</strong> omar.mojica1@utp.ac.pa</p>
+            </div>
+            <article>
+                <h3>Breve Introducción</h3>
+                <p>Mi objetivo principal en este curso es comprender a fondo los fundamentos del desarrollo web moderno. Espero dominar las estructuras semánticas e integrarlas de manera eficiente con estilos y backend para crear aplicaciones robustas y funcionales durante este semestre.</p>
+            </article>
+        </section>
+        <hr>
+        <!-- SECCIÓN 2: TECNOLOGÍAS -->
+        <section id="tecnologias">
+            <h2>Tecnologías a Dominar en el Semestre</h2>
+            <ul>
+                <li><strong>HTML5:</strong> Introducción al Desarrollo Web.</li>
+                <li><strong>CSS3:</strong> Diseño Web con HTML5 y CSS3.</li>
+                <li><strong>PHP:</strong> Programación de Aplicaciones Web.</li>
+                <li><strong>MySQL:</strong> Acceso a base de Datos en PHP.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>&copy; 2026 Desarrollo Web - Universidad Tecnológica de Panamá</p>
+    </footer>
+</body>
+</html>
